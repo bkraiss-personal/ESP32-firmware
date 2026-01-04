@@ -1,0 +1,17 @@
+[
+  {
+    "name": "WLED",
+    "url": "https://github.com/Aircoookie/WLED/releases/download/v0.15.3/WLED_0.15.3_ESP32.bin",
+    "description": "LED controller firmware"
+  },
+  {
+    "name": "ESPHome -NOT WORKING-",
+    "url": "http://ota.tasmota.com/tasmota32/release/tasmota32.bin",
+    "description": "Smart home automation firmware"
+  },
+  {
+    "name": "Tasmota v12.1",
+    "url": "http://ota.tasmota.com/tasmota32/release/tasmota32.bin",
+    "description": "MQTT IoT controller"
+  }
+]
